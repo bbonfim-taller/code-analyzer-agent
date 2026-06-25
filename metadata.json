@@ -1,0 +1,6 @@
+{
+  "name": "Code Analyzer Agent",
+  "description": "An interactive tool that analyzes code files using LLMs to provide structured quality, security, and performance feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
